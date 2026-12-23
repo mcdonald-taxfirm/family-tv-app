@@ -3,6 +3,10 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 121 | December 23
+New | Game alerts | A note when your team starts or a big game gets close. Change them in Settings, Sports.
+New | A ball for each sport | The loading art uses a football, puck, baseball and more.
+
 ## 118 | December 23
 New | Art for games in Live TV | You see the stadium when TipTV knows the game, or the sport when it doesn’t.
 New | Open actors while you watch | Press Right, go down to the cast and press OK to see their movies and shows.
