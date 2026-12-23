@@ -3,6 +3,10 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 118 | December 23
+New | Art for games in Live TV | You see the stadium when TipTV knows the game, or the sport when it doesn’t.
+New | Open actors while you watch | Press Right, go down to the cast and press OK to see their movies and shows.
+
 ## 116 | December 23
 Changed | Better show art in Live TV | It’s sharper, fades softly into the guide, and stops at the small player.
 Fixed | Empty black box in Live TV | The small player only shows up when something is in it.
