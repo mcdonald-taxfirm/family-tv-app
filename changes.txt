@@ -1,0 +1,25 @@
+# What each version changed, in plain words, for people who aren't in simple mode. Leave out anything only simple mode has.
+# "## number | date", then "New, Fixed or Changed | what | one short line about it". Newest first.
+# The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
+# Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
+
+## 105 | December 23
+New | See what changed | Every update now lists what’s new before you install it.
+
+## 103 | December 23
+New | Search bar in Movies & Shows | Search just movies, just shows, or both.
+New | Another try when a show won’t play | TipTV tries again, then looks for another copy.
+New | Says why something won’t play | No more guessing if it’s the show or the TV.
+
+## 99 | December 23
+Changed | Fewer genres to dig through | Your provider’s own categories are gone from Genres.
+
+## 97 | December 23
+Fixed | Sports closing by itself | It happened when darts was on.
+
+## 95 | December 23
+Changed | No more “No information” | A channel with no guide shows its own name instead.
+
+## 88 | December 23
+New | Simplified guide | One short list of channels. Turn it on in Settings, TV guide.
+Changed | Back never closes TipTV | Keep pressing it and you end up on Home.
