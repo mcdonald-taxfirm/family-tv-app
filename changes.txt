@@ -3,6 +3,12 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 113 | December 23
+New | Show art in Live TV | The show you’re on fills the black space behind its name.
+New | Show info while you watch | Press Right for the episode, cast and what’s on next.
+New | Channel list while you watch | Press Left to see what’s on. It used to skip back by accident.
+New | Odds stay on during the game | On the game cards, and when you press Right.
+
 ## 108 | December 23
 New | Error numbers | Anything that won’t play shows a number and what it means.
 Changed | More results when you search movies or shows | They fill the page as a grid instead of one row.
