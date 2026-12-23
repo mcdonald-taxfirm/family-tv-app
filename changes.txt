@@ -3,6 +3,10 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 115 | December 23
+New | Moving art while something loads | The T tips back and forth, so you can tell it’s not frozen.
+New | A tip-off for games | A basketball rolls off the T when a game is loading.
+
 ## 113 | December 23
 New | Show art in Live TV | The show you’re on fills the black space behind its name.
 New | Show info while you watch | Press Right for the episode, cast and what’s on next.
