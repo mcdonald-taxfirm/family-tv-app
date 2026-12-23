@@ -3,6 +3,11 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 125 | December 23
+New | Sent to you | Movies, shows and games someone sends you pop up here, then stay in their own row.
+New | Send to a TV | Hold OK on a movie, show or game to send it to another TV. Cam picks who can.
+New | Problems get reported | When something won’t play, its name and error number go to the editor.
+
 ## 121 | December 23
 New | Game alerts | A note when your team starts or a big game gets close. Change them in Settings, Sports.
 New | A ball for each sport | The loading art uses a football, puck, baseball and more.
