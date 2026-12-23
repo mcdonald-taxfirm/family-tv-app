@@ -3,6 +3,10 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 108 | December 23
+New | Error numbers | Anything that won’t play shows a number and what it means.
+Changed | More results when you search movies or shows | They fill the page as a grid instead of one row.
+
 ## 105 | December 23
 New | See what changed | Every update now lists what’s new before you install it.
 
