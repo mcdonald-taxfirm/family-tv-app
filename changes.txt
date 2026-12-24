@@ -4,12 +4,12 @@
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
 ## 131 | December 23
-New | More than one TV box | Cam can add a box to this TV with a code. It gets the same login, channels and settings.
-New | Boxes can be taken off | A box Cam removes signs itself out.
+New | More than one TV box | Another box can be added to this TV with a code. It gets the same login, channels and settings.
+New | Boxes can be taken off | A box that’s removed signs itself out.
 
 ## 125 | December 23
 New | Sent to you | Movies, shows and games someone sends you pop up here, then stay in their own row.
-New | Send to a TV | Hold OK on a movie, show or game to send it to another TV. Cam picks who can.
+New | Send to a TV | Hold OK on a movie, show or game to send it to another TV. The admin picks who can.
 New | Problems get reported | When something won’t play, its name and error number go to the editor.
 
 ## 121 | December 23
