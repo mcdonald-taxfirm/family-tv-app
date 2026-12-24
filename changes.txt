@@ -3,6 +3,9 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 154 | December 24
+New | Arrange rows | Hold OK on anything on Home or in Movies & Shows to put the rows in the order you like, or turn some off.
+
 ## 150 | December 24
 Fixed | Back while adding a team | Goes back to the list of sports first, instead of closing the whole menu.
 
