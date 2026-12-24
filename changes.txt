@@ -3,6 +3,9 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 135 | December 23
+Fixed | Search in Genres | It looks through movies and shows together, not just shows.
+
 ## 131 | December 23
 New | More than one TV box | Another box can be added to this TV with a code. It gets the same login, channels and settings.
 New | Boxes can be taken off | A box that’s removed signs itself out.
