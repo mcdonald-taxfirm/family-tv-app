@@ -3,6 +3,9 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 150 | December 24
+Fixed | Back while adding a team | Goes back to the list of sports first, instead of closing the whole menu.
+
 ## 149 | December 24
 Fixed | Add team in My Teams | Right gets you to it from the top row. Before, only Up did.
 Fixed | Missing posters | They come back by themselves after the cache is cleared or the internet drops.
