@@ -3,6 +3,10 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 161 | December 24
+Changed | Movie and show pages | Shows if it’s in your playlist, plus stream count.
+Changed | Picked streams | Only for that episode. The next one uses your playlist.
+
 ## 154 | December 24
 New | Arrange rows | Hold OK on anything on Home or in Movies & Shows to put the rows in the order you like, or turn some off.
 
