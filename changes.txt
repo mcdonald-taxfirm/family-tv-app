@@ -3,6 +3,10 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 149 | December 24
+Fixed | Add team in My Teams | Right gets you to it from the top row. Before, only Up did.
+Fixed | Missing posters | They come back by themselves after the cache is cleared or the internet drops.
+
 ## 147 | December 24
 New | Hundreds more in every genre | With AIOStreams on, genres also show movies and shows that aren’t in your playlist.
 New | Sort button in Genres | By popularity, newest, oldest, rating, title or length.
