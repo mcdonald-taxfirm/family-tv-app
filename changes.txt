@@ -3,6 +3,10 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 141 | December 23
+Fixed | Missing movies and shows | Thousands of titles from the playlist, like The Godfather and Breaking Bad, were listed as not being there.
+Changed | Small fixes install by themselves | They go on after you leave TipTV. Bigger updates still ask first.
+
 ## 138 | December 23
 Changed | More about every stream | The stream list shows the names and numbers AIOStreams sends, with everything about the highlighted one beside it.
 
