@@ -4,6 +4,12 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 171 | December 24
+New | New episodes | Row and badge for shows you watch or save.
+New | Collections | Movie series in order, on their own tab and on movie pages.
+New | Seasonal rows | Christmas movies and specials until January 1.
+Changed | Next episode | Streams load early, so it starts faster.
+
 ## 168 | December 24
 Changed | Captions | In a movie or show, on or off applies to that title only.
 
