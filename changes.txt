@@ -3,6 +3,9 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 138 | December 23
+Changed | More about every stream | The stream list shows the names and numbers AIOStreams sends, with everything about the highlighted one beside it.
+
 ## 135 | December 23
 Fixed | Search in Genres | It looks through movies and shows together, not just shows.
 
