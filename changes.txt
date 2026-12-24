@@ -4,6 +4,11 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 174 | December 24
+New | Game replays | Watch finished games from the start.
+New | Start from beginning | Restart live games. Press Right on a channel.
+New | Replay clock | On Final Scores, for games you can replay.
+
 ## 171 | December 24
 New | New episodes | Row and badge for shows you watch or save.
 New | Collections | Movie series in order, on their own tab and on movie pages.
