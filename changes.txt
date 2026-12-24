@@ -1,30 +1,44 @@
 # What each version changed, in plain words, for people who aren't in simple mode. Leave out anything only simple mode has.
 # "## number | date", then "New, Fixed or Changed | what | one short line about it". Newest first.
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
+# Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
+
+## 165 | December 24
+New | Game preview | Win prediction, last 5, injuries, weather.
+New | Live game stats | Win probability, scoring plays, top players.
+New | Game recaps | Highlights, recap, full player stats.
+New | Game sidebar | Same stats while you watch.
+New | Movie and show pages | Budget, box office, next episode, reviews.
+New | More like this | Better picks.
+New | Odds on finished games | Closing spread stays on the final score.
+Changed | Hidden backups | Hidden Backup categories still work as backup channels.
+New | Subtitles | Download more languages and adjust timing. AIOStreams only.
+Fixed | Captions list | Your language and English first.
+Changed | Cleaner wording | Shorter names and notes in Settings and across the app.
 
 ## 161 | December 24
 Changed | Movie and show pages | Shows if it’s in your playlist, plus stream count.
 Changed | Picked streams | Only for that episode. The next one uses your playlist.
 
 ## 154 | December 24
-New | Arrange rows | Hold OK on anything on Home or in Movies & Shows to put the rows in the order you like, or turn some off.
+New | Arrange rows | Reorder or hide rows on Home and Movies & Shows. Hold OK to open.
 
 ## 150 | December 24
-Fixed | Back while adding a team | Goes back to the list of sports first, instead of closing the whole menu.
+Fixed | Add team | Back returns to the sports list.
 
 ## 149 | December 24
-Fixed | Add team in My Teams | Right gets you to it from the top row. Before, only Up did.
-Fixed | Missing posters | They come back by themselves after the cache is cleared or the internet drops.
+Fixed | My Teams | Right now reaches Add team.
+Fixed | Missing posters | Reload automatically after clearing the cache or losing internet.
 
 ## 147 | December 24
-New | Hundreds more in every genre | With AIOStreams on, genres also show movies and shows that aren’t in your playlist.
-New | Sort button in Genres | By popularity, newest, oldest, rating, title or length.
-Fixed | Titles missing from their genre | A western comedy now shows under both.
+New | Bigger genres | Includes AIOStreams titles.
+New | Sort genres | Popularity, release date, rating, title or length.
+Fixed | Genres | Titles appear under every genre they belong to.
 
 ## 145 | December 23
-New | My Library | A tab in Movies & Shows with only your Favorites and your own categories.
-New | Favorites on Home | The movies and shows you saved have their own row on the home screen.
+New | My Library | Favorites and custom categories in one tab.
+New | Favorites on Home | New row for saved movies and shows.
 
 ## 142 | December 23
 New | Help from home | The admin can see TipTV on this TV and press buttons for you. A note shows whenever someone is looking.
