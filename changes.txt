@@ -3,6 +3,11 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 142 | December 23
+New | Help from home | The admin can see TipTV on this TV and press buttons for you. A note shows whenever someone is looking.
+Fixed | Shows with no episodes | Suggested shows that have nothing to play are left out.
+Fixed | Episodes that didn’t load | It tries again, then says what went wrong.
+
 ## 141 | December 23
 Fixed | Missing movies and shows | Thousands of titles from the playlist, like The Godfather and Breaking Bad, were listed as not being there.
 Changed | Small fixes install by themselves | They go on after you leave TipTV. Bigger updates still ask first.
