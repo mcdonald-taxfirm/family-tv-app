@@ -3,6 +3,11 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 147 | December 24
+New | Hundreds more in every genre | With AIOStreams on, genres also show movies and shows that aren’t in your playlist.
+New | Sort button in Genres | By popularity, newest, oldest, rating, title or length.
+Fixed | Titles missing from their genre | A western comedy now shows under both.
+
 ## 145 | December 23
 New | My Library | A tab in Movies & Shows with only your Favorites and your own categories.
 New | Favorites on Home | The movies and shows you saved have their own row on the home screen.
