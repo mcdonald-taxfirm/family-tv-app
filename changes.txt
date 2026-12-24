@@ -4,6 +4,11 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 186 | December 24
+Fixed | Game replays | Correct start time, more retries, and the reason when one fails.
+Fixed | Holding Back | After a failed replay, returns to the last channel that worked.
+Fixed | Rewind limit | Stops at the earliest point instead of jumping to live.
+
 ## 177 | December 24
 Changed | Faster streams | No more double wait. Stops after 20 seconds at most.
 Changed | Stuck movies | After 10 seconds, another stream takes over.
