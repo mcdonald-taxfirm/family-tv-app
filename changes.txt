@@ -4,6 +4,9 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 198 | December 24
+Fixed | Simplified guide | New look for the category list. It stays open until you close it.
+
 ## 191 | December 24
 Fixed | Missing streams | Some movies in your playlist showed none.
 Changed | Playlist movies | Fewer steps before the picture.
