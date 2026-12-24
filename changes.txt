@@ -4,6 +4,10 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 209 | December 24
+New | Close matches | Search finds it even with a wrong or misspelled word.
+Changed | Search | Opens on the microphone.
+
 ## 207 | December 24
 Fixed | Catch-up and replays | Error 3002.
 Fixed | Search | No more “Nothing found” while it’s still searching.
