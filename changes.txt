@@ -4,6 +4,9 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 204 | December 24
+Fixed | Collections | Two full rows fit on the screen, with names.
+
 ## 203 | December 24
 Fixed | Missing movies | Home Alone 1 and others now count as in your playlist.
 Changed | Playlist movies | Start loading while you’re on the movie’s page.
