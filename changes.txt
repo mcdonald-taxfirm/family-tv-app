@@ -3,6 +3,10 @@
 # The version being worked on is "next", because its number isn't known until it's built. Once it's published, put its number there.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 145 | December 23
+New | My Library | A tab in Movies & Shows with only your Favorites and your own categories.
+New | Favorites on Home | The movies and shows you saved have their own row on the home screen.
+
 ## 142 | December 23
 New | Help from home | The admin can see TipTV on this TV and press buttons for you. A note shows whenever someone is looking.
 Fixed | Shows with no episodes | Suggested shows that have nothing to play are left out.
