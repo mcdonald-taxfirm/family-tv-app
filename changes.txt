@@ -4,6 +4,10 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 260 | December 25
+Fixed | TV guide | Fewer channels with no guide.
+New | No guide list | In the editor. Shows channels missing a guide.
+
 ## 255 | December 25
 New | Send a channel | Hold OK on a channel, then Send to a TV.
 New | Simplified guide | 47 more channels.
