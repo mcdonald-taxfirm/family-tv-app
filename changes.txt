@@ -4,6 +4,11 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 225 | December 24
+New | Go to show | Hold OK in Continue watching.
+Changed | Add to… | One button for every category.
+Fixed | Episode pictures | Fewer blanks.
+
 ## 223 | December 24
 Fixed | Streams that don’t play | Tries every one by itself.
 Fixed | Endless loading | Moves to another stream.
