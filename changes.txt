@@ -4,6 +4,9 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 245 | December 25
+New | Library setup | Favorites and Continue watching, from the editor.
+
 ## 241 | December 25
 New | Favorites on top | Hold OK on a channel to add it.
 New | All live sports | In Live Now. Includes sports you turned off.
