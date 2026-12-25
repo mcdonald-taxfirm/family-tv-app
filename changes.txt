@@ -4,6 +4,11 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 237 | December 25
+Fixed | Game replays | Start on time and play to the end.
+New | Replay time offset | In guide settings.
+Changed | Replay bar | Starts over after the game’s time slot.
+
 ## 236 | December 25
 New | Search from the guide | Hold OK on a show.
 Fixed | Hold menu | Closing it keeps your place.
