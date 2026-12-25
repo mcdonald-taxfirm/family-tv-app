@@ -4,6 +4,16 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 241 | December 25
+New | Favorites on top | Hold OK on a channel to add it.
+New | All live sports | In Live Now. Includes sports you turned off.
+Changed | Standings | Each team gets highlighted.
+Changed | Search | Exact titles come first.
+Changed | Right button | Opens the highlighted category.
+Fixed | Crashes | In search, movie pages and Live TV.
+Fixed | Passcode and code screens | Every button can be reached.
+Fixed | Settings | Back returns to the same line.
+
 ## 237 | December 25
 Fixed | Game replays | Start on time and play to the end.
 New | Replay time offset | In guide settings.
