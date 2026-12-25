@@ -4,6 +4,9 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 218 | December 24
+Fixed | Movie pages | No more “null” while searching for streams.
+
 ## 216 | December 24
 Fixed | Dropped channels | Reconnect by themselves.
 Changed | Error messages | Say what went wrong.
