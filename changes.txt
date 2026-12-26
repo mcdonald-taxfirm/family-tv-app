@@ -4,6 +4,10 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 287 | December 25
+Fixed | Shows | Missing seasons on more shows, such as Intervention.
+Changed | Replays | Keeps the last 10 minutes for rewinding, with enough storage.
+
 ## 286 | December 25
 New | Replays | Skip to kickoff and skip halftime.
 Changed | Replays | Faster skipping. Loads ahead while you watch.
