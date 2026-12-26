@@ -4,6 +4,13 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 300 | December 26
+New | Add-ons | Use several at once, in any order. In Settings.
+New | Streams | Each add-on has its own list.
+Changed | Streams | Shows the count while still looking.
+Changed | Subtitles | Come from every add-on.
+Changed | Languages | Audio and captions start in English.
+
 ## 293 | December 26
 Fixed | Watch together | Everyone waits when a TV buffers.
 
