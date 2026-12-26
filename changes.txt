@@ -4,6 +4,10 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 290 | December 26
+New | Games | Bad streams switch by themselves.
+New | Games | Good streams move to the top.
+
 ## 289 | December 26
 New | Watch together | Same movie or show on two TVs, in sync.
 Changed | Send to a TV | Shows people’s names.
