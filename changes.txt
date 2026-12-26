@@ -4,6 +4,12 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 301 | December 26
+New | Start screen | Movies & Shows. In Settings > Playback.
+Fixed | Start screen | Used after 2 minutes away, whichever is picked.
+Fixed | Two boxes | Closing TipTV on one frees the other.
+Fixed | Login in use | Tries again sooner.
+
 ## 300 | December 26
 New | Add-ons | Use several at once, in any order. In Settings.
 New | Streams | Each add-on has its own list.
