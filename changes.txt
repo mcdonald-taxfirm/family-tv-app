@@ -4,6 +4,14 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 286 | December 25
+New | Replays | Skip to kickoff and skip halftime.
+Changed | Replays | Faster skipping. Loads ahead while you watch.
+Changed | Catch-up | Faster skipping and rewinding once it's loaded.
+Changed | Hold Right | Only fast-forwards when you're behind live.
+New | View Live TV | In the player's options when you're behind.
+Fixed | Shows | More missing seasons filled in, such as Intervention.
+
 ## 274 | December 25
 Changed | Game info | Spread also shown by the over/under.
 Fixed | Notifications | Back from a channel goes to it in Live TV.
