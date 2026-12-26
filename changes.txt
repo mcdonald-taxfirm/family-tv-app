@@ -4,6 +4,10 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 291 | December 26
+Fixed | Streams | Finds every stream the first time.
+Changed | Streams | New ones are tried before repeating.
+
 ## 290 | December 26
 New | Games | Bad streams switch by themselves.
 New | Games | Good streams move to the top.
