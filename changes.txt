@@ -4,11 +4,25 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 306 | December 27
+New | Settings | New look, and everything’s easier to find.
+New | Cable Box guide | In Settings > TV guide > Style.
+New | Big & Bold guide | In Settings > TV guide > Size.
+New | TV guide | Shows who’s playing in games.
+Fixed | Channel numbers | Not cut off with large text.
+New | Game reminders | Hold OK on an upcoming game.
+Fixed | Games | Stays on a stream that’s working.
+Fixed | Darts, golf and tennis | Only today’s streams are listed.
+Fixed | Simplified guide | Clock on channels with catch-up.
+New | Watched | A tag on movies and episodes you’ve seen.
+New | Mark as watched | Hold OK on a movie or episode.
+Fixed | Watch together | Titles from add-ons show on other TVs.
+
 ## 304 | December 26
 New | Watch here | Take over when another TV is playing.
 
 ## 301 | December 26
-New | Start screen | Movies & Shows. In Settings > Playback.
+New | Start screen | Movies & Shows. In Settings > General.
 Fixed | Start screen | Used after 2 minutes away, whichever is picked.
 Fixed | Two boxes | Closing TipTV on one frees the other.
 Fixed | Login in use | Tries again sooner.
@@ -21,7 +35,7 @@ Changed | Subtitles | Come from every add-on.
 Changed | Languages | Audio and captions start in English.
 
 ## 293 | December 26
-Fixed | Watch together | Everyone waits when a TV buffers.
+Fixed | Watch together | Titles from add-ons show on other TVs.
 
 ## 292 | December 26
 Changed | Streams | Play goes down the list in order, from the top.
