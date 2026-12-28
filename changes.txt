@@ -4,6 +4,9 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 314 | December 28
+Changed | Streams | Faster switching when one is down.
+
 ## 313 | December 28
 Fixed | Shows | Specials.
 
