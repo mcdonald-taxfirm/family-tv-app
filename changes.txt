@@ -4,6 +4,10 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 311 | December 27
+Fixed | Sports | Streams stay on the one you’re watching.
+Fixed | Reminders | Buttons work with the remote.
+
 ## 310 | December 27
 Fixed | Shows | Episode matching.
 New | Choose a stream | Back returns to the list.
