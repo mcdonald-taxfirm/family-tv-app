@@ -4,6 +4,11 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 317 | December 29
+New | Movies & Shows | Suggestion quizzes.
+New | Movies & Shows | Info and cast with Right.
+New | Movies & Shows | Skip intro.
+
 ## 316 | December 29
 Changed | Settings | Same switch for every on/off setting.
 
