@@ -4,6 +4,9 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 320 | December 29
+Fixed | Sports | Darts live status.
+
 ## 318 | December 29
 New | Watch together | Change streams without pausing everyone.
 
