@@ -4,6 +4,9 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 329 | December 31
+New | TV guide | Reports why a guide didn’t update.
+
 ## 328 | December 31
 New | Live TV | Refresh button for channels and guide.
 Changed | Live TV | Dates on today’s events.
