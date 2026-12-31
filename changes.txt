@@ -4,6 +4,11 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 328 | December 31
+New | Live TV | Refresh button for channels and guide.
+Changed | Live TV | Dates on today’s events.
+Fixed | Live TV | Old events on event channels.
+
 ## 327 | December 31
 New | Simplified guide | Add categories and channels from the regular guide.
 Changed | Settings | Skip without the scrubber is gone.
