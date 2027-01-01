@@ -4,6 +4,13 @@
 # Keep each line to a few words, the way app stores write release notes. No explaining.
 # Publishing copies this file next to latest.txt, which is where the update box on every TV reads it.
 
+## 331 | December 31
+New | Player | Not working? button: tries another stream.
+Changed | Player | Scrubber stays up while paused.
+Fixed | Live TV | Event channels split into 30-minute boxes.
+Fixed | Live TV | Dates on every event channel.
+Fixed | Sports | Buttons on reminder and game pop-ups.
+
 ## 329 | December 31
 New | TV guide | Reports why a guide didn’t update.
 
